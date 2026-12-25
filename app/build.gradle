@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ribbon'
+    compileSdk 34
+    defaultConfig { applicationId 'com.ribbon'; minSdk 23; targetSdk 33; versionCode 2; versionName '2.0' }
+}
